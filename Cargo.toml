@@ -3,4 +3,5 @@ name = "advent_of_code_2025"
 version = "0.1.0"
 edition = "2024"
 
-[dependencies]
+[dev-dependencies]
+mockall = "0.14.0"
